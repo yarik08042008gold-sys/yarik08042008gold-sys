@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="224" viewBox="0 0 1000 224" role="img" aria-labelledby="title">
+  <title id="title">Yaroslav – IT-drift og nettverk</title>
+  <defs>
+    <linearGradient id="bg"><stop stop-color="#090e16"/><stop offset="1" stop-color="#101e2b"/></linearGradient>
+    <linearGradient id="lid" x2="1" y2="1"><stop stop-color="#254c54"/><stop offset="1" stop-color="#153044"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.15" fill="#97c1cd" opacity=".22"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".42" stop-color="white"/></linearGradient>
+    <mask id="right"><rect x="440" width="560" height="224" fill="url(#fade)"/></mask>
+    <g id="unit" stroke-linejoin="round" stroke-width="1.6">
+      <path d="M-84 0 0 39 84 0V20L0 59-84 20Z" fill="#0e1d2c" stroke="#72b4cd"/>
+      <path d="M-84 0 0 39V59L-84 20Z" fill="#193645" stroke="#72b4cd"/>
+      <path d="M-84 0 0-39 84 0 0 39Z" fill="url(#lid)" stroke="#89ebd1"/>
+      <path d="M-72 16l23 10.5" stroke="#67edb7" stroke-width="4" stroke-linecap="round"/>
+      <path d="M17 41l4-2m5-2.5 4-2m5-2.5 4-2m5-2.5 4-2m5-2.5 4-2m5-2.5 4-2" stroke="#5388ab" stroke-width="4"/>
+      <circle cx="-17" cy="41" r="2.7" fill="#75a9ff"/><circle cx="-27" cy="36" r="2.7" fill="#63e8b6"/>
+    </g>
+  </defs>
+  <rect width="1000" height="224" rx="18" fill="url(#bg)"/>
+  <rect x="440" width="560" height="224" fill="url(#dots)" mask="url(#right)"/>
+  <g fill="none" stroke-width="1.8" stroke-linejoin="round">
+    <path d="M526 151l65-31 65 31 98-47m-163 16V88l48-23m190 55 86-41 49 23" stroke="#366281"/>
+    <path d="M574 190l82-39 87 41 81-39m-12-67 114 54-69 33 52 25" stroke="#459588"/>
+    <g fill="#101e2b" stroke="#64deba">
+      <circle cx="656" cy="151" r="6"/><circle cx="926" cy="140" r="6"/><circle cx="574" cy="190" r="4"/><circle cx="909" cy="198" r="4"/>
+    </g>
+    <g fill="#7baeff"><circle cx="639" cy="65" r="4"/><circle cx="526" cy="151" r="4"/><circle cx="964" cy="102" r="4"/></g>
+  </g>
+  <g transform="translate(784 68)">
+    <use href="#unit" y="72"/><use href="#unit" y="36"/><use href="#unit"/>
+    <path d="M-13-8-29 0-13 8M13-8 29 0 13 8M7-12-7 12" stroke="#78f5c6" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="51" y="116" font-size="82" font-weight="700" letter-spacing="-3.5" fill="#f5f8fc">Yaroslav<tspan fill="#58e6b0">.</tspan></text>
+    <text x="56" y="165" font-size="30" fill="#b8c7d9">IT-drift <tspan fill="#58e6b0">/</tspan> Nettverk</text>
+  </g>
+</svg>
